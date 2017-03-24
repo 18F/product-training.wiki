@@ -40,7 +40,7 @@ Good mentorship helps you learn faster. Experts help you understand what it mean
 Great product managers share some core personality traits, and one of them is a passion for creating meaningful outcomes. Product managers thrive when you give them an inspirational vision and the freedom to make strategic choices in support of that goal. And they tend to withdraw when you give them a meaningless goal to achieve: they'll get it done, but you will lose out on their strategic instincts and leadership abilities.
 
 ## Judging the team's progress ##
-It's easy to fall back on your usual standards for judging whether or not a project is successful. However, in an environment where _learning_ is your of our top goals, you need to adjust your evaluation criteria. The following are all useful metrics for judging how well your team is doing as they learn a new way of delivering products.
+It's easy to fall back on your usual standards for judging whether or not a project is successful. However, in an environment where _learning_ is one of your top goals, you need to adjust your evaluation criteria. The following are all useful metrics for judging how well your team is doing as they learn a new way of delivering products.
 
 ### Learning from failure ###
 If you want your team to learn, you cannot punish them for making mistakes. This makes them afraid to fail, and undermining a powerful teaching tool.
