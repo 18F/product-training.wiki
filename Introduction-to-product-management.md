@@ -1,6 +1,10 @@
 ## Understanding product management ##
 
-What on earth is product management? What do product managers _do_? Why should your team have a product manager?
+> What on earth is product management?
+
+> What do product managers _do_?
+
+> Why should this team have a product manager?
 
 When new roles get added to an organization, there has to be space for them. Everyone needs to understand how the role adds value. Organizational leadership needs to see how they fit into the organizational structure. Managers need to know how to keep them accountable — and how to empower them appropriately. The team needs to understand how to interact with them.
 
