@@ -10,7 +10,7 @@ Welcome to the product-training wiki! This is where all of the actual content li
 ## The curriculum ##
 The product management curriculum is divided into several main themes:
 
-+ [[Introduction to product management|intro-to-pm]]
++ [[Introduction to product management|introduction-to-product-management]]
 + [[Defining the problem space|defining-the-problem]]
 + [[Choosing a strategy|product-strategy]]
 + [[Building the product|building]]
