@@ -3,6 +3,6 @@ Key to any product is the foundational work of defining the problem space and vi
 
 ## Problem
 
-## Vision
+## Assumptions
 
-## Strategy
+## Risks
